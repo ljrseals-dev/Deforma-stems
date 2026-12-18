@@ -1,0 +1,683 @@
+{
+  "engine": "genius-brain/enigma",
+  "seed": 11,
+  "spec": {
+    "key": "A",
+    "mode": "phrygian",
+    "tempo": 84.0,
+    "vocal": "singer",
+    "sr": 16000
+  },
+  "sections": [
+    {
+      "name": "intro",
+      "start_bar": 0,
+      "bars": 2,
+      "progression": "i i",
+      "gear": "low",
+      "attempts": 1,
+      "avg_voicing_cost": 0.42
+    },
+    {
+      "name": "verse",
+      "start_bar": 2,
+      "bars": 4,
+      "progression": "i bII bVII i",
+      "gear": "high",
+      "attempts": 1,
+      "avg_voicing_cost": 3.31
+    },
+    {
+      "name": "bridge",
+      "start_bar": 6,
+      "bars": 2,
+      "progression": "i bVI",
+      "gear": "low",
+      "attempts": 1,
+      "avg_voicing_cost": 6.38
+    },
+    {
+      "name": "outro",
+      "start_bar": 8,
+      "bars": 2,
+      "progression": "i bII",
+      "gear": "low",
+      "attempts": 1,
+      "avg_voicing_cost": 2.25
+    }
+  ],
+  "bars": 10,
+  "files": {
+    "conditioning.json": "7a307c71190cb0499356195b00678f9200db712197852fe3d3ef339d8057b0d1",
+    "deformer_ac_guitar.wav": "fba7099b4a612bb312ca4b34fdaa19d14f307fe974614315cdf373569053898e",
+    "deformer_bass.wav": "824bc7e91322fd3c95717dce9cda24f1b5305ca75ff19bc5bfb0f42dd098277e",
+    "deformer_drums.wav": "09727a135e0e50360d96f33968dca5d743ad015ca2bdbe8a7b418c94fa789260",
+    "deformer_e_guitar.wav": "b15e53d2ee76060978027d11d1287d9b74f58eff1cf8dfebd28e1ba4888397ba",
+    "deformer_keys.wav": "04ad7a7e9ab45a60e4857b32f6736cdaf3c4fa5405fdfa2c7c52058593364c2e",
+    "deformer_piano.wav": "c87f13ae6e46cdc7646cd3ca641707f8ea64229b0cbc3c2380978afd403bb021",
+    "deformer_pitched_perc.wav": "268486615b67816bc9d90eaffceded1a6a1253c70bd30453042d5e93e94b3c63",
+    "deformer_sfx.wav": "8b7971dfa7856d539665804ff688f643af443e5b0cb117a8d1f13a4367ca6c8e",
+    "deformer_sitar.wav": "b9187c253a6d90031ccc074f6f3e3959bdbda117b6f8f5a078924b496415ac11",
+    "deformer_strings.wav": "4be091f0c91c0eaa869b8ecaf95436a90bbeb05a80a9bb5ac1aeea8960f0eb3d",
+    "deformer_vocals.wav": "59ae7dc455f6e8acf5da918bd2f48e3d8d72ace7a6fb14c12bf74807f1eaffbd",
+    "deformer_wind.wav": "44748218af88e10fb001c18188550408ffef0d130cccfc36e319823de6008895",
+    "enigma.mid": "af49914397ba140921dbaa73f4273ef41eee3c68e433a38a2ea020e2160fc7d3",
+    "enigma.wav": "cddf6a533a7a1c956f46d67160068a4a131c02e3762874d051cdb4905eccfc1b",
+    "recipes_found.json": "47d48633046337136663a9002ef39923ebd82424ef8be03a839cb6ccc4e35841",
+    "suno.json": "a997fc8ec7510a8597a96e60cf74981af034cd6e826aa179395b853f437ef645"
+  },
+  "ledger_ok": true,
+  "ledger": [
+    {
+      "seq": 0,
+      "event": "route",
+      "task_id": "enigma:11:0:intro",
+      "kind": "enigma_section",
+      "gear": "low",
+      "reasons": [
+        "score=2(complexity=2,risk=0)"
+      ],
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "f835607b581dbbe99b5b4b7161d1c637a76ff97a1eca7e6c5eea897125b755cb"
+    },
+    {
+      "seq": 1,
+      "event": "success",
+      "task_id": "enigma:11:0:intro",
+      "gear": "low",
+      "attempt": 0,
+      "provider": "stub-local",
+      "prev_hash": "f835607b581dbbe99b5b4b7161d1c637a76ff97a1eca7e6c5eea897125b755cb",
+      "hash": "1d371770c57a25a1819ece94b5d80d22c6665ca723bd9c2333b16ff586358063"
+    },
+    {
+      "seq": 2,
+      "event": "route",
+      "task_id": "enigma:11:1:verse",
+      "kind": "enigma_section",
+      "gear": "high",
+      "reasons": [
+        "score=3(complexity=3,risk=0)"
+      ],
+      "prev_hash": "1d371770c57a25a1819ece94b5d80d22c6665ca723bd9c2333b16ff586358063",
+      "hash": "bc85be34b913b2a0a178dd65b17a1a8254245348b11e5dd203c5e60fe1dbdbeb"
+    },
+    {
+      "seq": 3,
+      "event": "success",
+      "task_id": "enigma:11:1:verse",
+      "gear": "high",
+      "attempt": 0,
+      "provider": "stub-remote",
+      "prev_hash": "bc85be34b913b2a0a178dd65b17a1a8254245348b11e5dd203c5e60fe1dbdbeb",
+      "hash": "a58649e90529d90ad119db5c06c6d71a6c59c635fa100a758a8c5888c6190819"
+    },
+    {
+      "seq": 4,
+      "event": "route",
+      "task_id": "enigma:11:2:bridge",
+      "kind": "enigma_section",
+      "gear": "low",
+      "reasons": [
+        "score=2(complexity=2,risk=0)"
+      ],
+      "prev_hash": "a58649e90529d90ad119db5c06c6d71a6c59c635fa100a758a8c5888c6190819",
+      "hash": "8530aa04e709663ab295cffb53c1de41686e2ad9c8a70a1974c388d8009f1742"
+    },
+    {
+      "seq": 5,
+      "event": "success",
+      "task_id": "enigma:11:2:bridge",
+      "gear": "low",
+      "attempt": 0,
+      "provider": "stub-local",
+      "prev_hash": "8530aa04e709663ab295cffb53c1de41686e2ad9c8a70a1974c388d8009f1742",
+      "hash": "6b05a692027e0c95553547ef58f3bf4d22e929fbeff8171457c0d787c4c43a0d"
+    },
+    {
+      "seq": 6,
+      "event": "route",
+      "task_id": "enigma:11:3:outro",
+      "kind": "enigma_section",
+      "gear": "low",
+      "reasons": [
+        "score=2(complexity=2,risk=0)"
+      ],
+      "prev_hash": "6b05a692027e0c95553547ef58f3bf4d22e929fbeff8171457c0d787c4c43a0d",
+      "hash": "5b5b53eb04cac26879ebd46d1968b8ddfc542686f868a7315c7f0429d531c44a"
+    },
+    {
+      "seq": 7,
+      "event": "success",
+      "task_id": "enigma:11:3:outro",
+      "gear": "low",
+      "attempt": 0,
+      "provider": "stub-local",
+      "prev_hash": "5b5b53eb04cac26879ebd46d1968b8ddfc542686f868a7315c7f0429d531c44a",
+      "hash": "c2bf9817fa7c6253ed0ba50acae45d75666147762a5636df943d6baedac05d37"
+    }
+  ],
+  "fit": [],
+  "mix": {
+    "mixer": "motif",
+    "stems": [
+      {
+        "stem": "pad",
+        "role": "keys",
+        "pan": 0.5,
+        "hp_hz": 100,
+        "eq_bands": 2,
+        "sat": null,
+        "neural_table": false
+      },
+      {
+        "stem": "pulse",
+        "role": "guitar",
+        "pan": -0.5,
+        "hp_hz": 80,
+        "eq_bands": 2,
+        "sat": "diode",
+        "neural_table": true
+      },
+      {
+        "stem": "lead",
+        "role": "vocal",
+        "pan": 0.0,
+        "chain": "frontline:Big Chorus",
+        "stages": [
+          "grit",
+          "expander",
+          "eq+deess",
+          "compressor",
+          "tonal eq",
+          "slap+plate",
+          "limiter"
+        ],
+        "limiter": "sample-peak, not true-peak (as upstream)",
+        "tape_stage": {
+          "kind": "tape",
+          "drive_db": 2,
+          "mix": 0.2,
+          "neural_table": true
+        }
+      },
+      {
+        "stem": "strings",
+        "role": null,
+        "pan": -0.3
+      },
+      {
+        "stem": "piano",
+        "role": "keys",
+        "pan": 0.5,
+        "hp_hz": 100,
+        "eq_bands": 2,
+        "sat": null,
+        "neural_table": false
+      },
+      {
+        "stem": "kick",
+        "role": "kick",
+        "pan": 0,
+        "hp_hz": 28,
+        "eq_bands": 2,
+        "sat": "tube",
+        "neural_table": true
+      },
+      {
+        "stem": "808",
+        "role": "bass",
+        "pan": 0,
+        "hp_hz": 30,
+        "eq_bands": 2,
+        "sat": "tube",
+        "neural_table": true
+      },
+      {
+        "stem": "ambient",
+        "role": null,
+        "pan": 0.0
+      },
+      {
+        "stem": "bells",
+        "role": null,
+        "pan": -0.45
+      },
+      {
+        "stem": "wind",
+        "role": null,
+        "pan": 0.4
+      },
+      {
+        "stem": "guitar",
+        "role": "guitar",
+        "pan": -0.5,
+        "hp_hz": 80,
+        "eq_bands": 2,
+        "sat": "diode",
+        "neural_table": true
+      },
+      {
+        "stem": "e_guitar",
+        "role": null,
+        "pan": -0.6
+      },
+      {
+        "stem": "sitar",
+        "role": null,
+        "pan": 0.35
+      },
+      {
+        "stem": "birds",
+        "role": null,
+        "pan": 0.6
+      },
+      {
+        "stem": "hats",
+        "role": "hihat",
+        "pan": 0.349999994,
+        "hp_hz": 300,
+        "eq_bands": 1,
+        "sat": null,
+        "neural_table": false
+      },
+      {
+        "stem": "snare",
+        "role": "snare",
+        "pan": 0,
+        "hp_hz": 80,
+        "eq_bands": 2,
+        "sat": "tape",
+        "neural_table": true
+      },
+      {
+        "stem": "riser",
+        "role": null,
+        "pan": 0.0
+      }
+    ],
+    "loudness_before": {
+      "integrated_lufs": -8.07,
+      "momentary_last_lufs": -120.69,
+      "short_term_ungated_lufs": -45.37,
+      "sample_peak_db": 5.19,
+      "true_peak_db_est": 5.21
+    },
+    "loudness_after": {
+      "integrated_lufs": -16.0,
+      "momentary_last_lufs": -120.69,
+      "short_term_ungated_lufs": -53.3,
+      "sample_peak_db": -2.74,
+      "true_peak_db_est": -2.72
+    },
+    "gain_db": -7.93,
+    "true_peak_limited": false,
+    "target_lufs": -16.0,
+    "tp_ceiling_db": -1.0,
+    "quality": "fast",
+    "vocal_style": "frontline-big-chorus",
+    "cat": {
+      "search": {
+        "evaluated": 80,
+        "excerpt_s": 6.0,
+        "target_side_ratio": 0.5,
+        "min_anchor": 0.98,
+        "fold_down_preserved": true,
+        "top": [
+          {
+            "chain": [
+              "cycle:0.5:decorrelated"
+            ],
+            "score": 0.9549,
+            "mono_compat": 0.8957,
+            "anchor_level": 0.9886,
+            "side_ratio": 0.5
+          },
+          {
+            "chain": [
+              "cycle:0.5:decorrelated",
+              "anchor:100"
+            ],
+            "score": 0.9543,
+            "mono_compat": 0.8956,
+            "anchor_level": 0.9927,
+            "side_ratio": 0.497
+          },
+          {
+            "chain": [
+              "cycle:0.5:decorrelated",
+              "anchor:120"
+            ],
+            "score": 0.954,
+            "mono_compat": 0.8959,
+            "anchor_level": 0.9933,
+            "side_ratio": 0.4961
+          },
+          {
+            "chain": [
+              "cycle:0.5:decorrelated",
+              "anchor:150"
+            ],
+            "score": 0.953,
+            "mono_compat": 0.8969,
+            "anchor_level": 0.9944,
+            "side_ratio": 0.4932
+          },
+          {
+            "chain": [
+              "cycle:0.5:decorrelated",
+              "orbit:0.5:0.3",
+              "anchor:150"
+            ],
+            "score": 0.9478,
+            "mono_compat": 0.8905,
+            "anchor_level": 0.994,
+            "side_ratio": 0.5109
+          },
+          {
+            "chain": [
+              "cycle:0.5:decorrelated",
+              "orbit:0.5:0.3",
+              "anchor:120"
+            ],
+            "score": 0.9452,
+            "mono_compat": 0.8894,
+            "anchor_level": 0.9928,
+            "side_ratio": 0.514
+          },
+          {
+            "chain": [
+              "cycle:0.5:decorrelated",
+              "orbit:0.5:0.3",
+              "anchor:100"
+            ],
+            "score": 0.9443,
+            "mono_compat": 0.8891,
+            "anchor_level": 0.9922,
+            "side_ratio": 0.515
+          },
+          {
+            "chain": [
+              "cycle:0.5:decorrelated",
+              "orbit:0.5:0.3"
+            ],
+            "score": 0.9412,
+            "mono_compat": 0.889,
+            "anchor_level": 0.9879,
+            "side_ratio": 0.518
+          },
+          {
+            "chain": [
+              "cycle:0.3:decorrelated",
+              "orbit:0.1:0.9"
+            ],
+            "score": 0.9341,
+            "mono_compat": 0.9118,
+            "anchor_level": 0.99,
+            "side_ratio": 0.4539
+          },
+          {
+            "chain": [
+              "cycle:0.3:decorrelated",
+              "orbit:0.1:0.9",
+              "anchor:100"
+            ],
+            "score": 0.9334,
+            "mono_compat": 0.9116,
+            "anchor_level": 0.9933,
+            "side_ratio": 0.4513
+          }
+        ],
+        "baseline": {
+          "chain": [
+            "identity"
+          ],
+          "score": 0.7306,
+          "mono_compat": 0.9698,
+          "anchor_level": 0.977,
+          "side_ratio": 0.2519
+        }
+      },
+      "note": "a 'cycle' step replaces the mix's own side signal with a regenerated one; the mono fold-down is unchanged either way",
+      "chain": [
+        "cycle:0.5:decorrelated"
+      ],
+      "fold_down_error": 1.1102230246251565e-16,
+      "all_preserve_fold_down": true
+    },
+    "shaper_tables_valid": {
+      "tape": true,
+      "tube": true,
+      "diode": true,
+      "fuzz": true,
+      "fold": true
+    }
+  },
+  "tuning": {
+    "kick": {
+      "kind": "kick",
+      "a4": 440.0,
+      "measured": 26,
+      "skipped": 0,
+      "max_abs_cents": 0.42,
+      "mean_abs_cents": 0.42,
+      "tolerance_cents": 10.0,
+      "within_tolerance": true,
+      "notes": [
+        "A1"
+      ],
+      "rows": [
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 55.013,
+          "error_cents": 0.42
+        }
+      ]
+    },
+    "808": {
+      "kind": "808",
+      "a4": 440.0,
+      "measured": 16,
+      "skipped": 0,
+      "max_abs_cents": 0.26,
+      "mean_abs_cents": 0.12,
+      "tolerance_cents": 10.0,
+      "within_tolerance": true,
+      "notes": [
+        "A#1",
+        "A1",
+        "F1",
+        "G1"
+      ],
+      "rows": [
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.999,
+          "error_cents": -0.05
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.999,
+          "error_cents": -0.05
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.998,
+          "error_cents": -0.06
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.993,
+          "error_cents": -0.21
+        },
+        {
+          "note": "A#1",
+          "target_hz": 58.27,
+          "measured_hz": 58.268,
+          "error_cents": -0.06
+        },
+        {
+          "note": "A#1",
+          "target_hz": 58.27,
+          "measured_hz": 58.264,
+          "error_cents": -0.2
+        },
+        {
+          "note": "G1",
+          "target_hz": 48.999,
+          "measured_hz": 48.997,
+          "error_cents": -0.07
+        },
+        {
+          "note": "G1",
+          "target_hz": 48.999,
+          "measured_hz": 48.993,
+          "error_cents": -0.23
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.998,
+          "error_cents": -0.06
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.993,
+          "error_cents": -0.21
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.998,
+          "error_cents": -0.06
+        },
+        {
+          "note": "A1",
+          "target_hz": 55.0,
+          "measured_hz": 54.993,
+          "error_cents": -0.21
+        }
+      ]
+    }
+  },
+  "deformer_groups": {
+    "keys": [
+      "pad",
+      "pulse",
+      "ambient"
+    ],
+    "vocals": [
+      "lead"
+    ],
+    "strings": [
+      "strings"
+    ],
+    "piano": [
+      "piano"
+    ],
+    "drums": [
+      "kick",
+      "hats",
+      "snare"
+    ],
+    "bass": [
+      "808"
+    ],
+    "pitched_perc": [
+      "bells"
+    ],
+    "wind": [
+      "wind"
+    ],
+    "ac_guitar": [
+      "guitar"
+    ],
+    "e_guitar": [
+      "e_guitar"
+    ],
+    "sitar": [
+      "sitar"
+    ],
+    "sfx": [
+      "birds",
+      "riser"
+    ]
+  },
+  "ambient_strokes": 21,
+  "tuning_reference": {
+    "a4_hz": 440.0,
+    "key": "A"
+  }
+}
